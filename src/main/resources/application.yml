@@ -1,0 +1,7 @@
+spring:
+  application:
+    name: gamble_zero_be
+
+  liquibase:
+    change-log: classpath:db/changelog/db.changelog-master.yml
+    enabled: true

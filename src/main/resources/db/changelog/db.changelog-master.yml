@@ -1,0 +1,4 @@
+databaseChangeLog:
+  # Include all changelog files here in order
+  - include:
+      file: db/changelog/changes/001-initial-schema.yml
